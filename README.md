@@ -12,6 +12,6 @@
 ![Fungal Beta-Tubulin Phylogeny](Fungal_Beta_Tubulin_Phylogeny.png)
 
 * **`Fungal_Beta_Tubulin_Sequences.fasta`**: Raw FASTA sequences retrieved from UniProtKB.
-* **`Beta_Tubulin_Aligned.fasta`**: MUSCLE multiple sequence alignment output.
+* **`Beta_Tubulin_Align.fasta`**: MUSCLE multiple sequence alignment output.
 * **`Fungal_Beta_Tubulin_Phylogeny.png`**: Bootstrapped Maximum Likelihood phylogenetic tree.
 
